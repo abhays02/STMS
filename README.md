@@ -1,3 +1,8 @@
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Emergency Traffic Simulation — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Simulate roads → Detect vehicles → Adjust signals" /></p>
+<!-- flight-log-visuals:end -->
+
 # Smart Traffic Management System for Emergency Vehicles 🚦
 
 This project aims to address critical issues in modern traffic systems by introducing a **Smart Traffic Management System** designed to prioritize emergency vehicles such as ambulances and fire brigades. The system leverages traffic cameras and advanced algorithms to dynamically manage traffic lights based on real-time situations.
